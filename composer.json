@@ -4,6 +4,11 @@
 	"license": "MIT",
 	"type": "kirby-plugin",
 	"version": "1.0.0",
+	"extra": {
+		"kirby": {
+			"compatible": "^4.0 || ^5.0 || ^6.0"
+		}
+	},
 	"authors": [
 		{
 			"name": "Robert Farrelly",
